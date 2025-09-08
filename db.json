@@ -1,0 +1,573 @@
+{
+  "seller": [
+    {
+      "id": "2676",
+      "name": "Aditya",
+      "password": "Adi4656",
+      "email": "adi@gmail.com"
+    },
+    {
+      "id": "ed55",
+      "name": "Anuj",
+      "password": "Anuj5996@",
+      "email": "banoteanuj999@gmail.com"
+    },
+    {
+      "id": "50d9",
+      "name": "Mujtaba Sohail Dar",
+      "password": "1122",
+      "email": "Ali@gmail.com"
+    }
+  ],
+  "products": [
+    {
+      "id": "d1b6",
+      "name": "Watch",
+      "price": "60000",
+      "category": "Watch",
+      "color": "Black",
+      "description": "Titan Black ",
+      "image": "https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/10051889/2022/4/19/4ff081e8-9322-43c8-a603-43b701f3d1261650344072110-Titan-Neo-Gents-Men-Black-Analogue-watch-NL1805NM01-41216503-5.jpg"
+    },
+    {
+      "id": "5620",
+      "name": "IPhone",
+      "price": "60000",
+      "category": "Mobile",
+      "color": "Pink",
+      "description": "IPhone 16",
+      "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823"
+    },
+    {
+      "id": "a831",
+      "name": "Samsung Phone",
+      "price": "600000",
+      "category": "Mobile",
+      "color": "Blue",
+      "description": "Samsung Fold 7",
+      "image": "data:image/jpeg;base64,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"
+    },
+    {
+      "id": "f976",
+      "name": "Samsung Tv",
+      "price": "60000000",
+      "category": "Tv",
+      "color": "Black",
+      "description": "Samsung Smart TV ",
+      "image": "https://kaydeeelectronics.in/cdn/shop/files/untitled-design-2024-08-05t152903600-66b0a28a46e7c.webp?v=1737196902&width=1946"
+    },
+    {
+      "id": "b7f8",
+      "name": "Fastrack Mens watch",
+      "price": "60000",
+      "category": "Watch",
+      "color": " Gold",
+      "description": "Fastrack Men's Opulence Sun Moon Chronograph Analog Quartz Watch",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR3cEr9heD7ZzZx0IXPeajlU-rhpQs2hH3sESSf_ersrEo2QEfTBIma2VNcYVN0I8KQ9jois03CgFSR0q4sZ2zKmsUbpqvQMZqnB8xcAbyrEkL83XCT91AHJG8"
+    },
+    {
+      "id": "3966",
+      "name": "Noise Halo",
+      "price": "2500",
+      "category": "Watch",
+      "color": "Brown",
+      "description": "Noise Halo watch ",
+      "image": "https://m.media-amazon.com/images/I/71nMbil+9vL._SL1500_.jpg"
+    },
+    {
+      "id": "df56",
+      "name": "NoteBooks",
+      "price": "50",
+      "category": "Books",
+      "color": "Blue",
+      "description": "Classmate Book",
+      "image": "https://s3-pwa-prod.mumzworld.com/media/cGF0aD0lMkZtZWRpYSUyRmNhdGFsb2clMkZwcm9kdWN0JTJGdyUyRnQlMkZ3dGktMjQxMDUwMS1jbGFzc21hdGUtbWFudXNjcmlwdC1ib29rLTE5Mi1wYWdlcy1wYWNrLW9mLTYtYmx1ZS0xNjI5OTk0ODQ2LmpwZyZmaXQ9Y292ZXImd2lkdGg9NjQw/Classmate%20-%20Manuscript%20Book%20192%20Pages%20Pack%20of%206%20Blue.webp"
+    }
+  ],
+  "users": [
+    {
+      "id": "8dd6",
+      "name": "sunita",
+      "email": "sunita@login.com",
+      "password": "sun5996"
+    },
+    {
+      "id": "74b8",
+      "name": "Anuj",
+      "email": "anujbhau999@gmail.com",
+      "password": "Anuj5996"
+    },
+    {
+      "id": "0b64",
+      "name": "Adi",
+      "email": "adi@user.com",
+      "password": "Anuj5996@"
+    },
+    {
+      "id": "f328",
+      "name": "Prachi Sahu",
+      "email": "prachisahu@gmail.com",
+      "password": "Anuj5996"
+    },
+    {
+      "id": "ecad",
+      "name": "Mujtaba Sohail Dar",
+      "email": "mujtabadar98@gmail.com",
+      "password": "123"
+    }
+  ],
+  "cart": [
+    {
+      "id": "3493",
+      "name": "Samsung Phone",
+      "price": "600000",
+      "category": "Mobile",
+      "color": "Blue",
+      "description": "Samsung Fold 7",
+      "image": "data:image/jpeg;base64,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",
+      "quantity": 1,
+      "productId": "a831",
+      "userId": "ecad"
+    }
+  ],
+  "order": [
+    {
+      "id": "af39",
+      "userId": "8dd6",
+      "items": [
+        {
+          "id": "a290",
+          "name": "Watch",
+          "price": "60000",
+          "category": "Watch",
+          "color": "Black",
+          "description": "Titan Black ",
+          "image": "https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/10051889/2022/4/19/4ff081e8-9322-43c8-a603-43b701f3d1261650344072110-Titan-Neo-Gents-Men-Black-Analogue-watch-NL1805NM01-41216503-5.jpg",
+          "productId": "d1b6",
+          "userId": "8dd6",
+          "quantity": 3
+        }
+      ],
+      "totalAmount": 189050,
+      "billingDetails": {
+        "fullName": "ANUJ ANIL BANOTE",
+        "email": "sunita@login.com",
+        "address": "Mtv Phase 1 1B 202\nMohan Tulsi Vihar",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-06-21T15:07:19.036Z",
+      "status": "Processing"
+    },
+    {
+      "id": "c551",
+      "userId": "8dd6",
+      "items": [
+        {
+          "id": "4d61",
+          "name": "Hp Laptop",
+          "price": "600000",
+          "category": "Laptop",
+          "color": "White",
+          "description": "Hp Latest Laptop",
+          "image": "https://images-cdn.ubuy.co.in/654a5c0744736a723a6ee010-hp-15-6-fhd-laptop-intel-core.jpg",
+          "productId": "02cd",
+          "userId": "8dd6",
+          "quantity": 2
+        },
+        {
+          "id": "9b59",
+          "name": "IPhone",
+          "price": "60000",
+          "category": "Mobile",
+          "color": "Pink",
+          "description": "IPhone 16",
+          "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823",
+          "productId": "5620",
+          "userId": "8dd6",
+          "quantity": 2
+        },
+        {
+          "id": "2043",
+          "name": "Samsung Phone",
+          "price": "600000",
+          "category": "Mobile",
+          "color": "Blue",
+          "description": "Samsung Fold 7",
+          "image": "https://marvelafrica.co.ke/wp-content/uploads/2024/03/Samsung-Galaxy-Z-Fold-5-600x600-1.jpg",
+          "productId": "a831",
+          "userId": "8dd6",
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 2646050,
+      "billingDetails": {
+        "fullName": "ANUJ ANIL BANOTE",
+        "email": "john@gmail.com",
+        "address": "Mtv Phase 1 1B 202\nMohan Tulsi Vihar",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-06-21T15:14:18.588Z",
+      "status": "Processing"
+    },
+    {
+      "id": "0555",
+      "userId": "8dd6",
+      "items": [
+        {
+          "id": "4d61",
+          "name": "Hp Laptop",
+          "price": "600000",
+          "category": "Laptop",
+          "color": "White",
+          "description": "Hp Latest Laptop",
+          "image": "https://images-cdn.ubuy.co.in/654a5c0744736a723a6ee010-hp-15-6-fhd-laptop-intel-core.jpg",
+          "productId": "02cd",
+          "userId": "8dd6",
+          "quantity": 2
+        },
+        {
+          "id": "9b59",
+          "name": "IPhone",
+          "price": "60000",
+          "category": "Mobile",
+          "color": "Pink",
+          "description": "IPhone 16",
+          "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823",
+          "productId": "5620",
+          "userId": "8dd6",
+          "quantity": 2
+        },
+        {
+          "id": "2043",
+          "name": "Samsung Phone",
+          "price": "600000",
+          "category": "Mobile",
+          "color": "Blue",
+          "description": "Samsung Fold 7",
+          "image": "https://marvelafrica.co.ke/wp-content/uploads/2024/03/Samsung-Galaxy-Z-Fold-5-600x600-1.jpg",
+          "productId": "a831",
+          "userId": "8dd6",
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 2646050,
+      "billingDetails": {
+        "fullName": "ANUJ ANIL BANOTE",
+        "email": "sgsegseg",
+        "address": "Mtv Phase 1 1B 202\nMohan Tulsi Vihar",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-06-21T15:15:17.940Z",
+      "status": "Processing"
+    },
+    {
+      "id": "ae11",
+      "userId": "8dd6",
+      "items": [
+        {
+          "id": "9b59",
+          "name": "IPhone",
+          "price": "60000",
+          "category": "Mobile",
+          "color": "Pink",
+          "description": "IPhone 16",
+          "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823",
+          "productId": "5620",
+          "userId": "8dd6",
+          "quantity": 2
+        },
+        {
+          "id": "2043",
+          "name": "Samsung Phone",
+          "price": "600000",
+          "category": "Mobile",
+          "color": "Blue",
+          "description": "Samsung Fold 7",
+          "image": "https://marvelafrica.co.ke/wp-content/uploads/2024/03/Samsung-Galaxy-Z-Fold-5-600x600-1.jpg",
+          "productId": "a831",
+          "userId": "8dd6",
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 1386050,
+      "billingDetails": {
+        "fullName": "ANUJ ANIL BANOTE",
+        "email": "sunita@login.com",
+        "address": "Mtv Phase 1 1B 202\nMohan Tulsi Vihar",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-06-21T15:22:16.269Z",
+      "status": "Processing"
+    },
+    {
+      "id": "646e",
+      "userId": "74b8",
+      "items": [
+        {
+          "id": "2e7d",
+          "name": "Acer Nitro Laptop",
+          "price": "750000",
+          "category": "Laptop",
+          "color": "Black",
+          "description": "Acer Laptop",
+          "image": "https://m.media-amazon.com/images/I/71ZY6xyeV4L._AC_UF1000,1000_QL80_.jpg",
+          "quantity": 1,
+          "productId": "2efe",
+          "userId": "74b8"
+        },
+        {
+          "id": "05b5",
+          "name": "Watch",
+          "price": "60000",
+          "category": "Watch",
+          "color": "Black",
+          "description": "Titan Black ",
+          "image": "https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/10051889/2022/4/19/4ff081e8-9322-43c8-a603-43b701f3d1261650344072110-Titan-Neo-Gents-Men-Black-Analogue-watch-NL1805NM01-41216503-5.jpg",
+          "quantity": 2,
+          "productId": "d1b6",
+          "userId": "74b8"
+        }
+      ],
+      "totalAmount": 913550,
+      "billingDetails": {
+        "fullName": "ANUJ ANIL BANOTE",
+        "email": "anujbhau999@gmail.com",
+        "address": "Mtv Phase 1 1B 202\nMohan Tulsi Vihar",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-06-21T16:50:53.782Z",
+      "status": "Processing"
+    },
+    {
+      "id": "6e34",
+      "userId": "8dd6",
+      "items": [
+        {
+          "id": "acdb",
+          "name": "Watch",
+          "price": "60000",
+          "category": "Watch",
+          "color": "Black",
+          "description": "Titan Black ",
+          "image": "https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/10051889/2022/4/19/4ff081e8-9322-43c8-a603-43b701f3d1261650344072110-Titan-Neo-Gents-Men-Black-Analogue-watch-NL1805NM01-41216503-5.jpg",
+          "productId": "d1b6",
+          "userId": "8dd6"
+        },
+        {
+          "id": "87db",
+          "name": "Samsung Tv",
+          "price": "60000000",
+          "category": "Tv",
+          "color": "Black",
+          "description": "Samsung Smart TV ",
+          "image": "https://kaydeeelectronics.in/cdn/shop/files/untitled-design-2024-08-05t152903600-66b0a28a46e7c.webp?v=1737196902&width=1946",
+          "productId": "f976",
+          "userId": "8dd6"
+        },
+        {
+          "id": "e095",
+          "name": "Acer Nitro Laptop",
+          "price": "750000",
+          "category": "Laptop",
+          "color": "Black",
+          "description": "Acer Laptop",
+          "image": "https://m.media-amazon.com/images/I/71ZY6xyeV4L._AC_UF1000,1000_QL80_.jpg",
+          "productId": "2efe",
+          "userId": "8dd6"
+        },
+        {
+          "id": "ee4e",
+          "name": "Hp Laptop",
+          "price": "600000",
+          "category": "Laptop",
+          "color": "White",
+          "description": "Hp Latest Laptop",
+          "image": "https://images-cdn.ubuy.co.in/654a5c0744736a723a6ee010-hp-15-6-fhd-laptop-intel-core.jpg",
+          "productId": "02cd",
+          "userId": "8dd6"
+        },
+        {
+          "id": "c539",
+          "name": "Zebronics Headphone",
+          "price": "6000",
+          "category": "Headphone",
+          "color": "White",
+          "description": "Zebronics Silencio 111 Wireless Headphone",
+          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQdLIMkGHDkLJ0FiD4R1aXLJU5aqsDpGvNs4S81Dd1WA26gQTbhv0oQGTveockI6zi5bTY7Bu6vBAaT80KytVxTgRSfdIeexQ9ZY7YE94xFctLkSetaKIXn",
+          "productId": "af3b",
+          "userId": "8dd6"
+        },
+        {
+          "id": "1875",
+          "name": "Fastrack Mens watch",
+          "price": "60000",
+          "category": "Watch",
+          "color": " Gold",
+          "description": "Fastrack Men's Opulence Sun Moon Chronograph Analog Quartz Watch",
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR3cEr9heD7ZzZx0IXPeajlU-rhpQs2hH3sESSf_ersrEo2QEfTBIma2VNcYVN0I8KQ9jois03CgFSR0q4sZ2zKmsUbpqvQMZqnB8xcAbyrEkL83XCT91AHJG8",
+          "productId": "b7f8",
+          "userId": "8dd6"
+        },
+        {
+          "id": "e79b",
+          "name": "Samsung Phone",
+          "price": "600000",
+          "category": "Mobile",
+          "color": "Blue",
+          "description": "Samsung Fold 7",
+          "image": "https://marvelafrica.co.ke/wp-content/uploads/2024/03/Samsung-Galaxy-Z-Fold-5-600x600-1.jpg",
+          "productId": "a831",
+          "userId": "8dd6"
+        },
+        {
+          "id": "cf00",
+          "name": "IPhone",
+          "price": "60000",
+          "category": "Mobile",
+          "color": "Pink",
+          "description": "IPhone 16",
+          "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823",
+          "productId": "5620",
+          "userId": "8dd6"
+        }
+      ],
+      "totalAmount": 65242850,
+      "billingDetails": {
+        "fullName": "ANUJ ANIL BANOTE",
+        "email": "sunita@login.comdddddd",
+        "address": "Mtv Phase 1 1B 202\nMohan Tulsi Vihar",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-06-23T17:48:18.599Z",
+      "status": "Processing"
+    },
+    {
+      "id": "974b",
+      "userId": "f328",
+      "items": [
+        {
+          "id": "a1e9",
+          "name": "Watch",
+          "price": "60000",
+          "category": "Watch",
+          "color": "Black",
+          "description": "Titan Black ",
+          "image": "https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/10051889/2022/4/19/4ff081e8-9322-43c8-a603-43b701f3d1261650344072110-Titan-Neo-Gents-Men-Black-Analogue-watch-NL1805NM01-41216503-5.jpg",
+          "productId": "d1b6",
+          "userId": "f328"
+        }
+      ],
+      "totalAmount": 63050,
+      "billingDetails": {
+        "fullName": "XYZ",
+        "email": "banoteanuj999@gmail.com",
+        "address": "Mohan Tulsi Vihar Badlapur W",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-07-11T20:16:58.523Z",
+      "status": "Processing"
+    },
+    {
+      "id": "1a20",
+      "userId": "0b64",
+      "items": [
+        {
+          "id": "6964",
+          "name": "IPhone",
+          "price": "60000",
+          "category": "Mobile",
+          "color": "Pink",
+          "description": "IPhone 16",
+          "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823",
+          "productId": "5620",
+          "userId": "0b64"
+        },
+        {
+          "id": "4750",
+          "name": "Watch",
+          "price": "60000",
+          "category": "Watch",
+          "color": "Black",
+          "description": "Titan Black ",
+          "image": "https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/10051889/2022/4/19/4ff081e8-9322-43c8-a603-43b701f3d1261650344072110-Titan-Neo-Gents-Men-Black-Analogue-watch-NL1805NM01-41216503-5.jpg",
+          "productId": "d1b6",
+          "userId": "0b64",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 126050,
+      "billingDetails": {
+        "fullName": "Anuj Anil Banote",
+        "email": "banoteanuj999@gmail.com",
+        "address": "Mohan Tulsi Vihar Badlapur W",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-07-12T07:08:10.113Z",
+      "status": "Processing"
+    },
+    {
+      "id": "3379",
+      "userId": "0b64",
+      "items": [
+        {
+          "id": "3d5f",
+          "name": "Noise Halo",
+          "price": "2500",
+          "category": "Watch",
+          "color": "Brown",
+          "description": "Noise Halo watch ",
+          "image": "https://m.media-amazon.com/images/I/71nMbil+9vL._SL1500_.jpg",
+          "productId": "3966",
+          "userId": "0b64",
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 5300,
+      "billingDetails": {
+        "fullName": "Anuj Anil Banote",
+        "email": "banoteanuj999@gmail.com",
+        "address": "Mohan Tulsi Vihar Badlapur W",
+        "city": "Badlapur",
+        "zip": "421503"
+      },
+      "orderDate": "2025-08-02T10:04:51.394Z",
+      "status": "Processing"
+    },
+    {
+      "id": "c42b",
+      "userId": "ecad",
+      "items": [
+        {
+          "id": "f826",
+          "name": "IPhone",
+          "price": "60000",
+          "category": "Mobile",
+          "color": "Pink",
+          "description": "IPhone 16",
+          "image": "https://iplanet.one/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1__en-IN_30eae2de-a825-4431-8841-35f94ddbb5f8.jpg?v=1727248274&width=823",
+          "productId": "5620",
+          "userId": "ecad",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 63050,
+      "billingDetails": {
+        "fullName": "Mujtaba Sohail Dar",
+        "email": "mujtaba@gmail.com",
+        "address": "Eden value homes multan road lahore",
+        "city": "lahore",
+        "zip": "53700"
+      },
+      "orderDate": "2025-09-07T10:48:15.989Z",
+      "status": "Processing"
+    }
+  ]
+}
